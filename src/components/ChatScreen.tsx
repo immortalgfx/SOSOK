@@ -27,7 +27,7 @@ function dayLabel(iso: string): string {
 }
 
 export default function ChatScreen({ partner, onBack }: ChatScreenProps) {
-  const { session, profile } = useAuth();
+  const { session } = useAuth();
   const [messages, setMessages] = useState<Message[]>([]);
   const [partnerLive, setPartnerLive] = useState(partner);
   const [text, setText] = useState('');

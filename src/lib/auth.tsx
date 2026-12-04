@@ -44,7 +44,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     let active = true;
 
     const load = async () => {
-      const { data, error } = await supabase
+      const { data } = await supabase
         .from('profiles')
         .select('*')
         .eq('id', session.user.id)

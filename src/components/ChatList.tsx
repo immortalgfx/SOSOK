@@ -5,8 +5,6 @@ import {
   LogOut,
   Check,
   CheckCheck,
-  ArrowLeft,
-  Pencil,
   ShieldCheck,
 } from 'lucide-react';
 import { supabase, type Message, type Profile } from '@/lib/supabase';

@@ -20,7 +20,7 @@ export default function StudioScreen({ onBack }: { onBack: () => void }) {
   const [badgeUser, setBadgeUser] = useState('username');
   const [badgeType, setBadgeType] = useState('verified');
   const totalChance = useMemo(() => items.filter(x => x.active).reduce((a, x) => a + x.chance, 0), [items]);
-  const tabs: {id:Tab; label:string; icon:any}[] = [
+  const tabs: {id:Tab; label:string; icon: typeof BarChart3}[] = [
     {id:'overview',label:'Обзор',icon:BarChart3},{id:'users',label:'Аккаунты',icon:Users},
     {id:'reports',label:'Жалобы',icon:Flag},{id:'collectibles',label:'Персонажи',icon:Package},
     {id:'testing',label:'Тестовая зона',icon:FlaskConical},
